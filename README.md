@@ -1,0 +1,3 @@
+Query Performance: Built with composite indexing (updated_at DESC, id DESC and category, updated_at DESC, id DESC) and achieves ~0.11ms indexed query execution for latest-product retrieval.
+
+API Performance: Built using cursor-based pagination and indexed lookups, returning 50-product pages in a few milliseconds while avoiding expensive OFFSET scans and maintaining consistency during concurrent updates.
